@@ -1,7 +1,8 @@
 context("test source PPI")
 
 test_that("sourcePPI works", {
-  load("./testDataset.RData")
+  netzoo_download("unittest_datasets/source.PPI/source.PPI.RData")
+  load("./source.PPI.RData")
   tf <- data.frame(matrix(c("Rv0022c","Rv0023","Rv0042c","Rv0043c","Rv0047c","Rv0054"), 
                           nrow=6, byrow=T),stringsAsFactors=FALSE)
   # STRINGdb Version 10
