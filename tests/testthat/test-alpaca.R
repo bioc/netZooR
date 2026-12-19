@@ -2,7 +2,8 @@ context("test ALPACA result")
 
 test_that("ALPACA works", {
   
-  load("./testDataset.RData")
+  netzoo_download("unittest_datasets/alpaca/alpaca.RData")
+  load("./alpaca.RData")
   
   simp.alp <- alpaca(simp.mat,NULL,verbose=F)
   
